@@ -1,3 +1,3 @@
 Wiki
 
-[[images/VisioningIMG.jpeg]]
+[[figs/VisioningIMG.jpeg]]
