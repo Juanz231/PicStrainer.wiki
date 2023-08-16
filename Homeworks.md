@@ -1,3 +1,2 @@
-Wiki
-
+Vision board
 [[figs/VisioningIMG.jpeg]]
