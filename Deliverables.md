@@ -1,3 +1,1 @@
-Entrega 1
-
-(docs/Entrega1_P1.pdf)
+[Deliverable 1](docs/Entrega1_P1.pdf "Deliverable 1 PDF")
