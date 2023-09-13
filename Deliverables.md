@@ -191,4 +191,19 @@ https://github.com/jdmartinev/ProyectoPI_wiki.git
 ## 1. Architecture & Data
 
 ### 1.1. Deployment Diagram
-[[figs/Componentes.drawio]]
+[[figs/DiagDeploy.drawio.png]]
+
+### 1.2. Component Diagram
+
+[[figs/Componentes.drawio.png]]
+
+### 1.3. Data Model
+
+[[figs/dataModel.drawio.png]]
+
+## 2. Mockups
+[[figs/DiagNav.png]]
+
+## 3. Repository
+
+
