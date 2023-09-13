@@ -205,5 +205,9 @@ https://github.com/jdmartinev/ProyectoPI_wiki.git
 [[figs/DiagNav.png]]
 
 ## 3. Repository
+https://github.com/Juanz231/PicStrainer.git
+## 4. Video
+
+## 5. Project management
 
 
