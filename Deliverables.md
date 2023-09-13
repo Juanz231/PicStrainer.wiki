@@ -86,10 +86,13 @@ The limitations we have with our app are:
 * Clarity on the natural language
 * Capacity of scalability with user increase
 ## 1.4. Definitions
-**API:** Application Programming Interface
-**SDK:** Software development kit
-**SRS:** Software requirements specifications
-**HTTPS:** Hypertext Transfer Protocol Secure
+* **API:** Application Programming Interface
+
+* **SDK:** Software development kit
+
+* **SRS:** Software requirements specifications
+
+* **HTTPS:** Hypertext Transfer Protocol Secure
 
 ### 2. References
 Davis, A. M. (Ed.). (2015). Software Requirements: Objects, Functions, and States (Vol.
@@ -175,3 +178,8 @@ server.
 • The app shall not retain data if the user deletes their account.
 • In case of a data breach the system must inform the user.
  
+### 4. Video
+https://youtu.be/JK-fXAUA8yg
+
+### 5. Project management
+https://github.com/jdmartinev/ProyectoPI_wiki.git
