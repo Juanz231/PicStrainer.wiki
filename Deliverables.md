@@ -1,12 +1,12 @@
-#### **First deliverable**
+# **First deliverable**
 
-### **1. Introduction**
+## **1. Introduction**
 
-# **1.1. Purpose**
+### **1.1. Purpose**
 The number of pictures, we take nowadays is quite usual for the apps we use to run out of
 storage, this is also a problem because at the time we decide to organic our galleries it takes
 way too much time, time that we desire to reduce with our app.
-# **1.2. Scope**
+### **1.2. Scope**
 Describe the scope of the software under consideration by:
 1. it’s a picture administrator with storage capabilities
 This document specifies the requirements for an online picture administration application.
@@ -21,7 +21,7 @@ The app will allow users to:
 The product will be capable of analyzing natural language, allowing the user to easily
 communicate
 ## 1.3. Product Overview
-# 1.3.1. Product Perspective
+### 1.3.1. Product Perspective
 Our system integrates a user system that allows only the user to access their information. The
 system will be capable of facial recognition, which allows it to sort the images based on the
 user's input, which is given by a form within the page.
@@ -70,25 +70,25 @@ aim to empower our users with an experience that transcends language, location, 
 background. Whether you're a seasoned tech expert or a first-time user, we want to make sure
 that everyone can participate and feel empowered on our platform - a dynamic intersection of
 technology and human connection.
-# 1.3.2. Product functions
+### 1.3.2. Product functions
 Our platform offers a valuable feature for storing and filtering images that significantly improve
 their management. Nevertheless, due to limited storage capacity, it is necessary to compress the
 images to optimize space and ensure that the system operates efficiently. By compressing
 images, we can reduce their size without sacrificing their quality, enabling users to store more
 images without worrying about storage limitations. This feature enhances the user experience by 
 providing a reliable and efficient storage solution for businesses and individuals alike.
-# 1.3.3. User characteristics
+### 1.3.3. User characteristics
 The demographic we aim to serve are individuals who have a passion for photography and
 have amassed a significant collection of photos over time. They face the challenge of finding
 adequate storage space to accommodate their growing photo library and struggle with
 organizing their images in a way that is efficient and effective.
-# 1.3.4. Limitations
+### 1.3.4. Limitations
 The limitations we have with our app are:
 * Storage capability
 * Online capability
 * Clarity on the natural language
 * Capacity of scalability with user increase
-## 1.4. Definitions
+### 1.4. Definitions
 * **API:** Application Programming Interface
 
 * **SDK:** Software development kit
@@ -97,7 +97,7 @@ The limitations we have with our app are:
 
 * **HTTPS:** Hypertext Transfer Protocol Secure
 
-### 2. References
+## 2. References
 Davis, A. M. (Ed.). (2015). Software Requirements: Objects, Functions, and States (Vol.
 1). CRC Press.
 • Sommerville, I. (2016). Software Engineering (10th ed.). Pearson.
@@ -132,10 +132,10 @@ studies and a replication in software engineering. In Proceedings of the 18th
 International Conference on Evaluation and Assessment in Software Engineering
 (pp. 1-10).
 
-### 3. Specific requirements
-## 3.1. External interfaces
+## 3. Specific requirements
+### 3.1. External interfaces
 Does not apply.
-## 3.2. Functions
+### 3.2. Functions
 * FR01 - The product must have a form in which the user can upload their photos.
 * FR02 - On the main screen, the product should have a form in which the user can log in
 * or create an account.
@@ -152,13 +152,13 @@ Does not apply.
 * FR11 - The product will only allow the user to access their photos.
 * FR12 - The product should allow the user to upload all data that is allowed.
 
-## 3.3. Usability requirements
+### 3.3. Usability requirements
 * UR01 - The page must be usable for a maximum of 5 minutes after the first interaction.
 * UR02 - The user must be able to create an account in a maximum of 10 minutes.
 * UR03 - The page must be able to be displayed correctly on multiple devices.
 * UR04 - The page must work on different platforms: Google, Safari, and Edge.
 * UR05 - The system must allow the user to change the horizontal and vertical views.
-## 3.4. Performance requirements
+### 3.4. Performance requirements
 * PR01 - The photos will have a maximum weight of 200 kb.
 * PR02 - If the cloud storage is a maximum of 20 Gb, the product must support a maximum
 * of 15 users at a time.
@@ -166,14 +166,14 @@ Does not apply.
 * PR04 - The upload of photos should not take more than 5 minutes after the user indicates
 * that they want to see the gallery.
 * PR05 - The page must refresh at least 5 minutes after the user uploads their new photos.
-3.5. Logical database requirements
+**### 3.5. Logical database requirements**
 • DR01 - The database should organize users by subfolders.
 • DR02 - Photos should be tagged from the start to facilitate AI insight.
 • DR03 - The database must have a reserved space to guarantee its correct functioning.
 • DR04 - The administrator must be able to manage the database without running the
 server.
 • DR05 - The database must be running 100% of the time.
-3.6. Design constraints
+**### 3.6. Design constraints**
 • The user data shall never be shared with external services.
 • The product must pass international information regulations.
 • The product must not authorize bots to use the system.
@@ -181,13 +181,35 @@ server.
 • The app shall not retain data if the user deletes their account.
 • In case of a data breach the system must inform the user.
  
-### 4. Video
+**## 4. Video**
 https://youtu.be/JK-fXAUA8yg
 
-### 5. Project management
+**## 5. Project management**
 https://github.com/jdmartinev/ProyectoPI_wiki.git
 
-### Second deliverable
+# Second deliverable
 ## 1. Architecture & Data
 
-# 1.1. Deployment Diagram
+### 1.1. Deployment Diagram
+[[figs/DiagDeploy.drawio.png]]
+
+### 1.2. Component Diagram
+
+[[figs/Componentes.drawio.png]]
+
+### 1.3. Data Model
+
+[[figs/dataModel.drawio.png]]
+
+## 2. Mockups
+[[figs/DiagNav.png]]
+
+## 3. Repository
+https://github.com/Juanz231/PicStrainer.git
+## 4. Video
+
+https://youtu.be/A10kWGkBlDk?si=rD61aRbDY356jkSh
+
+## 5. Project management
+
+
