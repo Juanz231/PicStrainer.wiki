@@ -1,4 +1,4 @@
-## **1. Introduction**
+### **1. Introduction**
 # **1.1. Purpose**
 The number of pictures, we take nowadays is quite usual for the apps we use to run out of
 storage, this is also a problem because at the time we decide to organic our galleries it takes
@@ -90,3 +90,60 @@ The limitations we have with our app are:
 **SDK:** Software development kit
 **SRS:** Software requirements specifications
 **HTTPS:** Hypertext Transfer Protocol Secure
+
+### 2. References
+Davis, A. M. (Ed.). (2015). Software Requirements: Objects, Functions, and States (Vol.
+1). CRC Press.
+• Sommerville, I. (2016). Software Engineering (10th ed.). Pearson.
+• ISO/IEC/IEEE. (2019). Systems and software engineering - Requirements
+engineering. ISO/IEC/IEEE 29148:2018.
+Dillenberger, D., Schumacher, M., & Vierhauser, M. (2019). A survey of
+traceability in requirements engineering and model-driven development.
+Information and Software Technology, 109, 104-129.
+• Bauer, L., & King, M. (2019). Why Use HTTPS? Retrieved from
+https://developers.google.com/web/fundamentals/security/encrypt-in-transit/whyhttps
+• European Commission. (2016). Regulation (EU) 2016/679 of the European
+Parliament and of the Council of 27 April 2016 on the protection of natural persons
+with regard to the processing of personal data and on the free movement of such
+data, and repealing Directive 95/46/EC (General Data Protection Regulation).
+Official Journal of the European Union, L 119/1.
+• Information Commissioner's Office. (2021). Guide to the General Data Protection
+Regulation (GDPR). Retrieved from https://ico.org.uk/for-organisations/guide-todata-protection/guide-to-the-general-data-protection-regulation-gdpr/
+• World Wide Web Consortium (W3C). (2021). Web Content Accessibility
+Guidelines (WCAG) Overview. Retrieved from
+https://www.w3.org/WAI/standards-guidelines/wcag/
+• U.S. National Institute of Standards and Technology (NIST). (2020). Special
+Publication 800-53: Security and Privacy Controls for Information Systems and
+Organizations. Retrieved from https://csrc.nist.gov/publications/detail/sp/800-
+53/rev-5/final
+• ISO/IEC/IEEE. (2011). Systems and software engineering - Life cycle processes -
+Requirements engineering. ISO/IEC/IEEE 29148:2011.
+• International Electrotechnical Commission (IEC). (2021). IEC 61508: Functional
+safety of electrical/electronic/programmable electronic safety-related systems.
+Retrieved from https://www.iec.ch/standards/iec-61508-ed2-0
+• Wohlin, C. (Ed.). (2012). Guidelines for snowballing in systematic literature
+studies and a replication in software engineering. In Proceedings of the 18th
+International Conference on Evaluation and Assessment in Software Engineering
+(pp. 1-10).
+
+### 3. Specific requirements
+## 3.1. External interfaces
+Does not apply.
+## 3.2. Functions
+* FR01 - The product must have a form in which the user can upload their photos.
+* FR02 - On the main screen, the product should have a form in which the user can log in
+* or create an account.
+* FR03 - The product must allow the user to view the photos they have uploaded.
+* FR04 - The product could allow the joining of several filters.
+* FR05 - The product should not have integration with social networks to share directly
+* with the application.
+* FR06 - The product could integrate a function to compress your photos.
+* FR07 - The product could have a function that allows for increasing the quality of a
+* photo.
+* FR08 - The product should not access or modify local storage.
+* FR09 - The product will not share user photos.
+* FR10 - The product must allow the user to remove or delete photos from it.
+* FR11 - The product will only allow the user to access their photos.
+* FR12 - The product should allow the user to upload all data that is allowed.
+
+ 
