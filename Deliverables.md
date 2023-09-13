@@ -146,4 +146,32 @@ Does not apply.
 * FR11 - The product will only allow the user to access their photos.
 * FR12 - The product should allow the user to upload all data that is allowed.
 
+## 3.3. Usability requirements
+* UR01 - The page must be usable for a maximum of 5 minutes after the first interaction.
+* UR02 - The user must be able to create an account in a maximum of 10 minutes.
+* UR03 - The page must be able to be displayed correctly on multiple devices.
+* UR04 - The page must work on different platforms: Google, Safari, and Edge.
+* UR05 - The system must allow the user to change the horizontal and vertical views.
+## 3.4. Performance requirements
+* PR01 - The photos will have a maximum weight of 200 kb.
+* PR02 - If the cloud storage is a maximum of 20 Gb, the product must support a maximum
+* of 15 users at a time.
+* PR03 - The user will only have access to 4,500 photos.
+* PR04 - The upload of photos should not take more than 5 minutes after the user indicates
+* that they want to see the gallery.
+* PR05 - The page must refresh at least 5 minutes after the user uploads their new photos.
+3.5. Logical database requirements
+• DR01 - The database should organize users by subfolders.
+• DR02 - Photos should be tagged from the start to facilitate AI insight.
+• DR03 - The database must have a reserved space to guarantee its correct functioning.
+• DR04 - The administrator must be able to manage the database without running the
+server.
+• DR05 - The database must be running 100% of the time.
+3.6. Design constraints
+• The user data shall never be shared with external services.
+• The product must pass international information regulations.
+• The product must not authorize bots to use the system.
+• The system cannot access information outside the authorized by the user.
+• The app shall not retain data if the user deletes their account.
+• In case of a data breach the system must inform the user.
  
