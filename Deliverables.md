@@ -208,6 +208,8 @@ https://github.com/jdmartinev/ProyectoPI_wiki.git
 https://github.com/Juanz231/PicStrainer.git
 ## 4. Video
 
+https://youtu.be/A10kWGkBlDk?si=rD61aRbDY356jkSh
+
 ## 5. Project management
 
 
