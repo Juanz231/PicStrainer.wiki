@@ -1,5 +1,7 @@
-# ### first deliverable
+#### **First deliverable**
+
 ### **1. Introduction**
+
 # **1.1. Purpose**
 The number of pictures, we take nowadays is quite usual for the apps we use to run out of
 storage, this is also a problem because at the time we decide to organic our galleries it takes
@@ -184,3 +186,8 @@ https://youtu.be/JK-fXAUA8yg
 
 ### 5. Project management
 https://github.com/jdmartinev/ProyectoPI_wiki.git
+
+### Second deliverable
+## 1. Architecture & Data
+
+# 1.1. Deployment Diagram
