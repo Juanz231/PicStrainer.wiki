@@ -195,7 +195,7 @@ https://github.com/jdmartinev/ProyectoPI_wiki.git
 
 ### 1.2. Component Diagram
 
-[[figs/Componentes.drawio.png]]
+[[figs/componentes.drawio.png]]
 
 ### 1.3. Data Model
 
