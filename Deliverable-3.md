@@ -3,7 +3,7 @@
 
 ### 1.2. Component Diagram
 
-[[figs/componentes.png]]
+[[figs/componentes.jpg]]
 
 ### 1.3. Data Model
 
