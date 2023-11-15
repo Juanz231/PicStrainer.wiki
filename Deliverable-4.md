@@ -4,4 +4,4 @@ The project is quite scalable, as many other functionalities could be implemente
 
 ### Usability Analisis:
 
-
+[[figs/UsabilityAnalisis.png]]
