@@ -1,5 +1,5 @@
 ### 1. Project requirements:
-[[figs/ProjectRequirements.png]]
+[[figs/ProjectRequirements.jpg]]
 
 ### 2. Poster:
 [[figs/PicStrainer.png]]
