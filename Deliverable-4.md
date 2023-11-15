@@ -7,7 +7,7 @@
 ## 3. System design:
 
 ### 3.1. Logic View:
-[[figs/]]
+[[figs/ClassDiagram.png]]
 
 ### 3.2. Data Model:
 [[figs/dataModel.drawio.png]]
