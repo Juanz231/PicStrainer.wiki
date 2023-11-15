@@ -1,3 +1,9 @@
+### 1. Project requirements:
+[[figs/ProjectRequirements.png]]
+
+### 2. Poster:
+[[figs/PicStrainer.png]]
+
 ### Usability Analisis:
 [[figs/UsabilityAnalisis.png]]
 
