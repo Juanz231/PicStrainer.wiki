@@ -16,7 +16,7 @@
 [[figs/]]
 
 ### 3.4. Deployment View:
-[[figs/DiagDeploy.draw.io.png]]
+[[figs/DiagDeploy.drawio.png]]
 
 ## 4. Usability analisis:
 [[figs/UsabilityAnalisis.png]]
