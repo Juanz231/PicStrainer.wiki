@@ -13,7 +13,7 @@
 [[figs/dataModel.drawio.png]]
 
 ### 3.3. Implementation View:
-[[figs/]]
+[[figs/Component_Diagram.png]]
 
 ### 3.4. Deployment View:
 [[figs/DiagDeploy.drawio.png]]
